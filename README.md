@@ -14,12 +14,3 @@ Aplikasi ini memungkinkan pengguna untuk menambah, mengedit, menghapus, mencari,
 - Hapus satu, hapus semua, atau hapus semua tugas selesai.
 - Drag & Drop sorting untuk mengatur urutan tugas, tersimpan otomatis.
 
-## Struktur file
-project-folder/
-├── index.html
-├── css/
-│ └── style.css
-├── js/
-│ └── script.js
-└── README.md
-
