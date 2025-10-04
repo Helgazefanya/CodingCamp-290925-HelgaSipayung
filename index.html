@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do List — Enhanced</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>To-Do List</h1>
+      <p class="subtitle">Tambah, filter, edit, urutkan (drag &amp; drop), dan simpan. Data tersimpan di browser.</p>
+    </header>
+
+    <section class="card form-card">
+      <form id="todo-form" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="todo-text">Tugas</label>
+            <input type="text" id="todo-text" name="todoText" placeholder="Contoh: Belajar struktur data" required />
+            <small class="error" id="error-text"></small>
+          </div>
+
+          <div class="field short">
+            <label for="todo-date">Tanggal</label>
+            <input type="date" id="todo-date" name="todoDate" required />
+            <small class="error" id="error-date"></small>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" id="add-btn" class="btn primary">Tambah</button>
+          <button type="button" id="clear-form" class="btn">Bersihkan</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card filter-card">
+      <div class="filter-top">
+        <div class="status-group" role="tablist" aria-label="Filter status">
+          <button class="status-btn active" data-status="all">Semua</button>
+          <button class="status-btn" data-status="active">Belum Selesai</button>
+          <button class="status-btn" data-status="completed">Selesai</button>
+        </div>
+
+        <div class="search-row">
+          <input type="text" id="filter-text" placeholder="Cari tugas..." aria-label="Pencarian tugas" />
+          <input type="date" id="filter-date" aria-label="Filter berdasarkan tanggal" />
+          <button id="clear-filter" class="btn">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card list-card">
+      <div class="list-header">
+        <h2>Daftar Tugas</h2>
+        <div class="list-actions">
+          <button id="clear-completed" class="btn">Hapus Selesai</button>
+          <button id="clear-all" class="btn danger">Hapus Semua</button>
+        </div>
+      </div>
+
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+      <p id="empty-message" class="empty">Belum ada tugas. Tambah tugas baru di atas.</p>
+      <p class="hint">Tarik dan pindahkan tugas untuk mengubah urutan — urutan tersimpan otomatis.</p>
+    </section>
+
+    <footer class="footer">
+      <p>Project mini: To-Do List • Helga Zefanya Sipayung</p>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
